@@ -59,7 +59,7 @@
                 includesText: 'Includes:',
                 features: ['No credit card required', 'Limited Agent requests', 'Limited Tab completions'],
                 buttonText: 'Download',
-                buttonVariant: 'secondary',
+                buttonVariant: 'outline',
             };
             const proPlan = {
                 title: 'Pro',
@@ -72,7 +72,32 @@
                     'Maximum context windows',
                 ],
                 buttonText: 'Get Pro',
+                buttonVariant: 'secondary',
+            };
+            const enterprisePlan = {
+                title: 'Enterprise',
+                price: '$100/mo.',
+                includesText: 'Everything in Pro, plus:',
+                features: [
+                    'Unlimited Agent requests',
+                    'Unlimited Tab completions',
+                    'Background Agents',
+                    'Maximum context windows',
+                ],
+                buttonText: 'Get Enterprise',
                 buttonVariant: 'primary',
+            };
+            const chaosPlan = {
+                title: 'Ultra',
+                price: '$200/mo.',
+                includesText: 'Everything in Enterprise, plus:',
+                features: [
+                    'Experimental features first',
+                    'Priority support from Agents',
+                    'Unlimited context switching',
+                ],
+                buttonText: 'Unleash Chaos',
+                buttonVariant: 'crazy',
             };
 
             return (
@@ -84,6 +109,8 @@
                         {/* This is the same as writing: title="Hobby" price="Free" includesText="Includes:" etc. */}
                         <PricingCard {...hobbyPlan} />
                         <PricingCard {...proPlan} />
+                        <PricingCard {...enterprisePlan} />
+                        <PricingCard {...chaosPlan} />
                     </div>
                 </>
             );
